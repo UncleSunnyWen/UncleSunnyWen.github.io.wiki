@@ -1,1 +1,3 @@
-***** test Sidebar
+***** This is a Sidebar
+[[https://github.com/UncleSunnyWen/UncleSunnyWen.github.io/wiki][Home]]
+[[https://github.com/UncleSunnyWen/UncleSunnyWen.github.io/wiki/Second-Page][Second-Page]]
