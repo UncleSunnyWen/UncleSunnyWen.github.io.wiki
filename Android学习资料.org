@@ -1,40 +1,40 @@
-* Android学习资料
+*** Android学习资料
 
-** Android官方培训课程中文版
-https://github.com/kesenhoo/android-training-course-in-chinese
+**** Android官方培训课程中文版
+[[https://github.com/kesenhoo/android-training-course-in-chinese]]
 
-** Android study notes.
-https://github.com/CharonChui/AndroidNote
+**** Android study notes.
+[[https://github.com/CharonChui/AndroidNote]]
 
-** Android 学习资料收集
-https://github.com/Freelander/Android_Data
+**** Android 学习资料收集
+[[https://github.com/Freelander/Android_Data]]
 
-** Android 一些重要知识点解析整理
-https://github.com/FX-Max/Point-of-Android
+**** Android 一些重要知识点解析整理
+[[https://github.com/FX-Max/Point-of-Android]]
 
-** Android 开发中的日常积累
-https://github.com/lizhangqu/CoreLink
+**** Android 开发中的日常积累
+[[https://github.com/lizhangqu/CoreLink]]
 
-** 一个定期翻译国外Android优质的技术、开源库、软件架构设计、测试等文章的开源项目
-https://github.com/bboyfeiyu/android-tech-frontier
+**** 一个定期翻译国外Android优质的技术、开源库、软件架构设计、测试等文章的开源项目
+[[https://github.com/bboyfeiyu/android-tech-frontier]]
 
-** Android源码设计模式分析开源项目
-https://github.com/simple-android-framework-exchange/android_design_patterns_analysis
+**** Android源码设计模式分析开源项目
+[[https://github.com/simple-android-framework-exchange/android_design_patterns_analysis]]
 
-** AndroidWeekly中国文章翻译项目
-https://github.com/AWCNTT/ArticleTranslateProject
+**** AndroidWeekly中国文章翻译项目
+[[https://github.com/AWCNTT/ArticleTranslateProject]]
 
-** stackoverflow上Java相关回答整理翻译
-https://github.com/giantray/stackoverflow-java-top-qa
+**** stackoverflow上Java相关回答整理翻译
+[[https://github.com/giantray/stackoverflow-java-top-qa]]
 
-** android-best-practices
-https://github.com/futurice/android-best-practices
+**** android-best-practices
+[[https://github.com/futurice/android-best-practices]]
 
-** Design pattern samples implemented in Java
-https://github.com/iluwatar/java-design-patterns
+**** Design pattern samples implemented in Java
+[[https://github.com/iluwatar/java-design-patterns]]
 
-** An awesome list of tips for android.
-https://github.com/tangqi92/Android-Tips
+**** An awesome list of tips for android.
+[[https://github.com/tangqi92/Android-Tips]]
 
-** Extensive Open-Source Guides for Android Developers
-https://github.com/codepath/android_guides
+**** Extensive Open-Source Guides for Android Developers
+[[https://github.com/codepath/android_guides]]
