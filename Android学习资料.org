@@ -1,6 +1,6 @@
 *** Android学习资料
 
-**** androiddevtools
+**** AndroidDevTools
 [[http://www.androiddevtools.cn/index.html]]
 
 **** Android官方培训课程中文版
