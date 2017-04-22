@@ -1,5 +1,7 @@
 ***** [[https://wiki.deepin.org/index.php?title=%E9%A6%96%E9%A1%B5][deepin百科]]
+***** [[https://linux.cn/][Linux.CN]]
 ***** [[https://github.com/jobbole][伯乐在线]]
+***** [[https://www.oschina.net/][开源中国]]
 ***** [[https://github.com/justjavac][迷渡]]
 ***** [[https://github.com/LittleFriendsGroup/AndroidSdkSourceAnalysis][ANDROID SDK 源码解析]]
 ***** [[https://github.com/android-cn][android-cn]]
